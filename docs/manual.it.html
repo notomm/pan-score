@@ -1,0 +1,39 @@
+<h1>Score per Pan</h1>
+<p>Uno spazio di lavoro che mostra le tracce MIDI di Pan come tab per chitarra, tab per basso o spartito per piano, e ti permette di scriverci sopra. La pagina e il MIDI sono le stesse note: se cambi uno, l'altro lo segue, e l'annulla di Pan funziona ovunque.</p>
+<p>Si apre con la scheda <b>Score</b>. Se il progetto è vuoto, scegli <b>Nuova traccia chitarra</b>, <b>Nuova traccia basso</b> o <b>Nuova traccia piano</b>, oppure importa qualcosa.</p>
+
+<h2>Leggere</h2>
+<figure><img src="img/tab.jpg" alt="Una parte di chitarra scritta come note e tab, con il cursore su un tasto"></figure>
+<p>Scegli la <b>Traccia</b>, poi <b>Tab chitarra</b>, <b>Tab basso</b> o <b>Spartito piano</b>. All'inizio Score sceglie la vista per te, e ricorda la tua per ogni traccia.</p>
+<table><tr><td><b>Accordatura</b>, <b>Capotasto</b></td><td>I tasti vengono ricalcolati. Le note che senti non cambiano.</td></tr><tr><td><b>Note</b></td><td>Togli la spunta per vedere solo la tab, con il suo ritmo.</td></tr><tr><td><b>Tonalità</b></td><td><i>Auto</i> la trova quando ci sono abbastanza note. Se è sbagliata, sceglila tu.</td></tr><tr><td><b>Più breve</b></td><td>Il valore di nota più piccolo sulla pagina. Cambia solo la pagina, non il MIDI.</td></tr></table>
+<p>Premi <kbd>Spazio</kbd> per suonare. Una linea segue la musica e la pagina scorre con lei.</p>
+
+<h2>Scrivere</h2>
+<p>Clicca la pagina per mettere lì il cursore, scegli una durata e scrivi.</p>
+<h3>Su una tab</h3>
+<ol><li>Clicca una corda e scrivi il numero del tasto. Da 10 in su, scrivi le due cifre velocemente.</li><li>Premi <kbd>→</kbd> e scrivi il successivo.</li><li>Per un accordo resta lì: <kbd>↑</kbd> o <kbd>↓</kbd> per cambiare corda, poi il suo tasto.</li></ol>
+<p>Per le note che arrivano da altrove, Score sceglie la corda più comoda. Per spostarne una usa <kbd>Alt</kbd>+<kbd>↑</kbd> o <kbd>Alt</kbd>+<kbd>↓</kbd>, oppure cliccala con il tasto destro.</p>
+<h3>Sul pentagramma</h3>
+<figure><img src="img/piano.jpg" alt="Una parte di piano su due pentagrammi"></figure>
+<ol><li>Scrivi una nota da <kbd>A</kbd> a <kbd>G</kbd>, oppure clicca una riga e premi <kbd>Invio</kbd>.</li><li>Premi <kbd>→</kbd> per la successiva. Con <kbd>Maiusc</kbd>, una lettera aggiunge una nota all'accordo.</li><li><kbd>↑</kbd> e <kbd>↓</kbd> la spostano di un semitono, con <kbd>Maiusc</kbd> di un'ottava.</li></ol>
+<p>Le lettere sono i nomi inglesi delle note: A è La, B Si, C Do, D Re, E Mi, F Fa, G Sol. Seguono la tonalità: con un diesis, <kbd>F</kbd> scrive Fa diesis. Nello spartito per piano una nota resta sul pentagramma dove l'hai scritta.</p>
+<table><tr><th>Tasto</th><th>Cosa fa</th></tr><tr><td><kbd>←</kbd> <kbd>→</kbd></td><td>Nota precedente o successiva</td></tr><tr><td><kbd>+</kbd> <kbd>-</kbd></td><td>Più lunga o più breve</td></tr><tr><td><kbd>.</kbd> <kbd>/</kbd></td><td>Con il punto, terzina</td></tr><tr><td><kbd>Maiusc</kbd>+<kbd>↑</kbd> <kbd>↓</kbd></td><td>Su una tab: su o giù di un semitono</td></tr><tr><td><kbd>Canc</kbd></td><td>Elimina la nota</td></tr><tr><td><kbd>Inizio</kbd> <kbd>Fine</kbd></td><td>Prima o ultima nota</td></tr></table>
+<p>La durata vale per tutto l'accordo. In una parte in loop, una nota che scrivi compare in ogni ripetizione. Se scrivi dopo la fine, la parte si allunga.</p>
+
+<h2>Guitar Pro e PDF</h2>
+<p>È tutto sotto <b>File</b>, a destra nella barra.</p>
+<table><tr><th></th><th>Importa</th><th>Salva</th></tr><tr><td>.gp (Guitar Pro 7 e 8), .gp5</td><td>Sì</td><td>Sì</td></tr><tr><td>.gpx, .gp4, .gp3</td><td>Sì</td><td>No</td></tr><tr><td>PDF</td><td>No</td><td>Sì, A4 o Letter</td></tr></table>
+<p><b>Importare</b> crea una traccia MIDI per ognuna che spunti, con le sue corde, l'accordatura e il capotasto. Entrano solo le note: bending, slide e vibrato restano fuori. Pan ha un solo tempo e un solo numero di battiti per battuta, quindi i cambi lungo il brano si perdono. La finestra di importazione ti dice cosa cambia.</p>
+<p><b>Salvare come Guitar Pro</b> scrive il ritmo che vedi, non i tempi esatti del MIDI. In un file .gp5 il piano diventa due tracce, una per mano. La batteria si può importare ma non salvare.</p>
+<p><b>PDF</b> inizia ogni traccia su una pagina nuova e si stampa nitido a ogni dimensione.</p>
+
+<h2>Da una registrazione alle note</h2>
+<figure><img src="img/review.jpg" alt="Le note trovate in un riff di chitarra, disegnate sopra la registrazione"></figure>
+<ol><li><b>File ▸ Trasforma una registrazione in note…</b>, poi scegli un file audio o una clip audio del progetto. Puoi anche trascinare un file sulla pagina.</li><li>Premi <b>Insieme</b> per sentire le note insieme alla registrazione.</li><li>Guarda le linee verticali: devono cadere sui battiti. Altrimenti correggi <b>Tempo (BPM)</b> o prova <b>÷2</b> e <b>×2</b>.</li><li>Se le note ripetute sono unite, o una nota è spezzata, sposta <b>Note ripetute</b>. Fallo per primo, perché cerca di nuovo le note.</li><li>Correggi il resto: trascina una nota su o giù, o premi <kbd>Canc</kbd> per toglierla.</li><li>Premi <b>Aggiungi</b>. Le note vanno su una nuova traccia, e puoi continuare a correggerle sulla pagina.</li></ol>
+<p>Funziona con una nota alla volta: una linea di basso, un riff, una melodia. Non usa l'IA. Il canto è più difficile, perché gli slittamenti possono diventare note in più, e così le corde lasciate risuonare una sull'altra.</p>
+<h3>Accordi</h3>
+<p>Per gli accordi installa il plug-in facoltativo <b>Score Chords (AI)</b>. Nella stessa finestra compare il menu <b>Cerca</b>: scegli <b>Accordi (IA)</b>. L'IA gira sul tuo computer e non invia nulla. Funziona meglio con uno strumento alla volta.</p>
+
+<h2>Se qualcosa non va</h2>
+<table><tr><td>Alcune note non si possono suonare su questo strumento</td><td>Sono troppo gravi, troppo acute o troppo lontane per l'accordatura. Restano nel MIDI. Prova un'altra accordatura, meno capotasto o lo spartito per piano.</td></tr><tr><td>Il ritmo è confuso</td><td>La parte è suonata liberamente. Scegli una nota <b>Più breve</b> di valore maggiore, o raddrizza i tempi nello spazio MIDI di Pan.</td></tr><tr><td>Le stanghette sono nel posto sbagliato</td><td>Imposta i battiti per battuta nel Mixer.</td></tr><tr><td>Un piccolo logo alphaTab sui brani lunghi</td><td>alphaTab disegna gli spartiti, e i suoi autori chiedono che resti visibile.</td></tr></table>
+<p>Senza il plug-in i progetti si aprono come sempre nel Mixer, con tutte le note.</p>

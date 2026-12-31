@@ -1,0 +1,39 @@
+<h1>Score for Pan</h1>
+<p>A workspace that shows Pan's MIDI tracks as guitar tab, bass tab or piano score, and lets you write on them. The page and the MIDI are the same notes: change one and the other follows, and Pan's undo works everywhere.</p>
+<p>Open it with the <b>Score</b> tab. If the project is empty, choose <b>New guitar track</b>, <b>New bass track</b> or <b>New piano track</b>, or import something.</p>
+
+<h2>Read</h2>
+<figure><img src="img/tab.jpg" alt="A guitar part written as notes and tab, with the cursor on a fret"></figure>
+<p>Choose the <b>Track</b>, then <b>Guitar tab</b>, <b>Bass tab</b> or <b>Piano score</b>. Score chooses a view for you at first, and remembers yours for each track.</p>
+<table><tr><td><b>Tuning</b>, <b>Capo</b></td><td>The frets are worked out again for them. The notes you hear don't change.</td></tr><tr><td><b>Notation</b></td><td>Untick it to see the tab alone, with its rhythm.</td></tr><tr><td><b>Key</b></td><td><i>Auto</i> finds it once there are enough notes. Choose it yourself if it is wrong.</td></tr><tr><td><b>Shortest</b></td><td>The smallest note value on the page. It changes the page only, not the MIDI.</td></tr></table>
+<p>Press <kbd>Space</kbd> to play. A line follows the music and the page scrolls with it.</p>
+
+<h2>Write</h2>
+<p>Click the page to put the cursor there, choose a length, and type.</p>
+<h3>On a tab</h3>
+<ol><li>Click a string and type the fret number. For 10 or more, type the two digits quickly.</li><li>Press <kbd>→</kbd> and type the next one.</li><li>For a chord, stay there: <kbd>↑</kbd> or <kbd>↓</kbd> to another string, then its fret.</li></ol>
+<p>Score chooses the easiest string for notes that come from elsewhere. To move one, use <kbd>Alt</kbd>+<kbd>↑</kbd> or <kbd>Alt</kbd>+<kbd>↓</kbd>, or right-click it.</p>
+<h3>On the staff</h3>
+<figure><img src="img/piano.jpg" alt="A piano part on two staves"></figure>
+<ol><li>Type a note from <kbd>A</kbd> to <kbd>G</kbd>, or click a line and press <kbd>Enter</kbd>.</li><li>Press <kbd>→</kbd> for the next one. With <kbd>Shift</kbd>, a letter adds a note to the chord.</li><li><kbd>↑</kbd> and <kbd>↓</kbd> move it by a semitone, with <kbd>Shift</kbd> by an octave.</li></ol>
+<p>Letters follow the key: with one sharp, <kbd>F</kbd> writes F sharp. On a piano score, a note stays on the staff where you wrote it.</p>
+<table><tr><th>Key</th><th>What it does</th></tr><tr><td><kbd>←</kbd> <kbd>→</kbd></td><td>Previous or next note</td></tr><tr><td><kbd>+</kbd> <kbd>-</kbd></td><td>Longer or shorter</td></tr><tr><td><kbd>.</kbd> <kbd>/</kbd></td><td>Dotted, triplet</td></tr><tr><td><kbd>Shift</kbd>+<kbd>↑</kbd> <kbd>↓</kbd></td><td>On a tab: up or down a semitone</td></tr><tr><td><kbd>Del</kbd></td><td>Delete the note</td></tr><tr><td><kbd>Home</kbd> <kbd>End</kbd></td><td>First or last note</td></tr></table>
+<p>A length belongs to the whole chord. In a looped part, a note you write appears in every repeat. Writing after the end makes the part longer.</p>
+
+<h2>Guitar Pro and PDF</h2>
+<p>Everything is under <b>Files</b>, at the right of the toolbar.</p>
+<table><tr><th></th><th>Import</th><th>Save</th></tr><tr><td>.gp (Guitar Pro 7 and 8), .gp5</td><td>Yes</td><td>Yes</td></tr><tr><td>.gpx, .gp4, .gp3</td><td>Yes</td><td>No</td></tr><tr><td>PDF</td><td>No</td><td>Yes, A4 or Letter</td></tr></table>
+<p><b>Importing</b> makes a MIDI track for each one you tick, with its strings, tuning and capo. Only the notes come in: bends, slides and vibrato are left out. Pan has one tempo and one number of beats per bar, so changes along a song are lost. The import window tells you what changes.</p>
+<p><b>Saving as Guitar Pro</b> writes the rhythm you see, not the exact timing of the MIDI. In a .gp5 file a piano becomes two tracks, one for each hand. Drums can be imported but not saved.</p>
+<p><b>PDF</b> starts each track on a new page and prints sharp at any size.</p>
+
+<h2>From a recording to notes</h2>
+<figure><img src="img/review.jpg" alt="The notes found in a guitar riff, drawn over the recording"></figure>
+<ol><li><b>Files ▸ Turn a recording into notes…</b>, then choose a sound file or an audio clip of the project. You can also drop a file on the page.</li><li>Press <b>Both</b> to hear the notes together with the recording.</li><li>Look at the vertical lines: they should fall on the beats. If not, correct the <b>Tempo</b> or try <b>÷2</b> and <b>×2</b>.</li><li>If repeated notes are joined, or one note is cut into pieces, move <b>Repeated notes</b>. Do this first, because it finds the notes again.</li><li>Fix what is left: drag a note up or down, or press <kbd>Del</kbd> to remove it.</li><li>Press <b>Add</b>. The notes go on a new track, and you can keep correcting them on the page.</li></ol>
+<p>It works with one note at a time: a bass line, a riff, a melody. It uses no AI. Singing is harder, because slides can become extra notes, and so are strings left ringing into each other.</p>
+<h3>Chords</h3>
+<p>For chords, install the optional plug-in <b>Score Chords (AI)</b>. A <b>Listen for</b> menu appears in the same window: choose <b>Chords (AI)</b>. The AI runs on your computer and nothing is sent anywhere. It works best with one instrument at a time.</p>
+
+<h2>If something is wrong</h2>
+<table><tr><td>"Notes can't be played on this instrument"</td><td>They are too low, too high or too far apart for the tuning. They stay in the MIDI. Try another tuning, less capo, or the piano score.</td></tr><tr><td>The rhythm looks messy</td><td>The part was played freely. Choose a longer <b>Shortest</b> note, or straighten the timing in Pan's MIDI workspace.</td></tr><tr><td>The bar lines are in the wrong place</td><td>Set the beats per bar in the Mixer.</td></tr><tr><td>A small alphaTab logo on longer pieces</td><td>alphaTab draws the scores, and its authors ask that it stays visible.</td></tr></table>
+<p>Without the plug-in, your projects open as usual in the Mixer, with all their notes.</p>

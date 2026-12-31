@@ -1,0 +1,13 @@
+{
+  "id": "pan-score-transcribe",
+  "name": "Score Chords (AI)",
+  "version": "0.1.0",
+  "description": "Optional add-on for the Score plug-in: finds chords and several notes at once in a recording of one instrument, with a small AI model (Basic Pitch by Spotify). It runs on your computer: nothing is sent or downloaded. Needs Score.",
+  "author": "The Kitchen Suite contributors",
+  "license": "GPL-3.0-or-later",
+  "main": "main.js",
+  "apps": ["pan"],
+  "repository": "notomm/pan-score",
+  "min_app_version": "1.0.0-beta.5",
+  "languages": ["en", "it"]
+}

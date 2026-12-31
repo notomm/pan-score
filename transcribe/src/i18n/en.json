@@ -1,0 +1,5 @@
+{
+  "name": "Chords (AI)",
+  "about": "Uses AI: a small model called Basic Pitch, by Spotify. It runs on this computer and nothing is sent anywhere. It works best with one instrument at a time.",
+  "changed": "This version of Pan has changed something Score Chords needs"
+}
