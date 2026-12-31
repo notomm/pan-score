@@ -22,7 +22,8 @@ class Editor {
   /** The note at the cursor. */
   under() { const s = this.spot(), c = this.cur; if (!s || Math.abs(s.a - c.a) > 1) return null; return s.notes.find(q => this.rowOf(s, q) === c.row && !q.q.isTieDestination) || null; }
   struck() { const out = new Map(); for (const s of this.spots) if (Math.abs(s.a - this.cur.a) <= 1) for (const q of s.notes) if (!q.q.isTieDestination) out.set(q.x.n, q.x); return [...out.values()]; }
-  xAt(a, l = this.line()) { let i = -1; l.forEach((s, k) => { if (s.a <= a + 1) i = k; }); const s = l[i]; if (!s) return null; const n = l[i + 1], end = n && n.bar === s.bar ? n.x : s.bar.realBounds.x + s.bar.realBounds.w, f = s.len ? Math.min(1, Math.max(0, (a - s.a) / s.len)) : 0; return { s, x: s.x + (end - s.x) * f }; }
+  /** Runs evenly from beat to beat, through the barlines too; only a new line of the page makes it jump. */
+  xAt(a, l = this.line()) { let i = -1; l.forEach((s, k) => { if (s.a <= a + 1) i = k; }); const s = l[i]; if (!s) return null; const n = l[i + 1], on = n && n.sys === s.sys, end = on ? n.x : s.bar.realBounds.x + s.bar.realBounds.w, len = on ? n.a - s.a : s.len, f = len > 0 ? Math.min(1, Math.max(0, (a - s.a) / len)) : 0; return { s, x: s.x + (end - s.x) * f }; }
   show() {
     const c = this.cur, p = c && this.xAt(c.a); this.box.style.display = p ? '' : 'none'; if (!p) return; const g = this.gap(p.s), y = p.s.bar.firstLineY + c.row * g, h = c.kind === 'tab' ? g : g * 2; this.box.className = 'sc-cur' + (c.n ? ' on' : ''); this.box.style.cssText = `left:${p.x - 8}px;top:${y - h / 2}px;width:16px;height:${h}px`; this.y = y; this.V.lengths();
   }

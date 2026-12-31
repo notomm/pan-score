@@ -1,7 +1,7 @@
 {
   "id": "pan-score",
   "name": "Score",
-  "version": "0.9.0",
+  "version": "0.9.1",
   "description": "A workspace that shows Pan's MIDI tracks as guitar tab, bass tab or piano score, and lets you write on them. Reads and writes Guitar Pro files, saves PDF, and turns a recording of one instrument into notes, one note at a time. Editor only: it changes nothing in how Pan exports sound.",
   "author": "The Kitchen Suite contributors",
   "license": "GPL-3.0-or-later",
