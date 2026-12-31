@@ -88,7 +88,7 @@ Use **Files** at the right of the toolbar, or drop a Guitar Pro file on the page
 
 It works with **one note at a time**: a bass line, a riff, a melody, a voice. Chords and whole songs come out wrong, and a window warns you when the sound looks like that. It is plain signal processing that runs on your computer, with no AI and nothing to download.
 
-For chords there is a separate, optional plug-in, **[Score Chords (AI)](transcribe)**. When it is installed, **Listen for** appears in the window and offers both.
+For chords there is a separate, optional plug-in, **[Score Chords (AI)](plugin/transcribe)**. When it is installed, **Listen for** appears in the window and offers both.
 
 Before anything is added you see the notes over the recording:
 
@@ -119,8 +119,10 @@ By hand: download `pan-score.zip` from [Releases](../../releases) and choose it 
 
 ## Changing things
 
-The optional add-on is in [`transcribe/`](transcribe).
+The code is in [`plugin/`](plugin): run the commands from there. The manual is in [`docs/`](docs).
+
+The optional add-on is in [`transcribe/`](plugin/transcribe).
 
 Edit `src/`, then `node build.mjs` writes `main.js` (Pan installs a single file per plug-in; alphaTab and its font are inside it). `tools/outlines.py` makes the music symbols for the PDF again, if alphaTab or the font change.
-`python test/smoke.py <kitchen-suite folder>` checks it inside a real Pan (needs Playwright). `python docs/print.py` prints the manuals, `python tools/release.py` makes the zip for a release.
+`python test/smoke.py <kitchen-suite folder>` checks it inside a real Pan (needs Playwright). `python ../docs/print.py` prints the manuals, `python tools/release.py` makes the zip for a release.
 It uses some of Pan's own modules (`project`, `layout`, `ui`, `mixer`), which are not part of the documented plug-in API.
