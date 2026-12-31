@@ -1,4 +1,6 @@
-**Guitar tab, bass tab and piano score, inside Pan.** First release.
+**The playhead moves smoothly.** While playing, it used to skip the space around every barline. Now it runs evenly from note to note.
+
+Score: guitar tab, bass tab and piano score, inside Pan.
 
 - **Write on the page:** every change goes into the MIDI, with undo
 - **Guitar Pro files:** opens `.gp`, `.gp5`, `.gpx`, `.gp4` and `.gp3`, saves `.gp` and `.gp5`
