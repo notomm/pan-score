@@ -8,7 +8,7 @@
 Write on the page, open Guitar Pro files, print PDFs, and turn recordings into notes.
 
 [![License: GPL v3](https://img.shields.io/badge/license-GPL--3.0--or--later-5cbf60?style=flat-square)](LICENSE)
-![Version](https://img.shields.io/badge/version-0.9.0-5cbf60?style=flat-square)
+![Version](https://img.shields.io/badge/version-0.9.1-5cbf60?style=flat-square)
 ![For Pan](https://img.shields.io/badge/for-Pan%201.0.0--beta.5%20or%20newer-555?style=flat-square)
 ![Languages](https://img.shields.io/badge/languages-English%20·%20Italiano-555?style=flat-square)
 
@@ -21,6 +21,11 @@ Write on the page, open Guitar Pro files, print PDFs, and turn recordings into n
 <img src="docs/img/preview.webp" alt="Score: typing a guitar tab, and turning a recording into notes">
 
 </div>
+
+## Video
+
+https://github.com/user-attachments/assets/dcae7a6b-858b-4c47-8518-445b8cb407b1
+
 
 <br>
 
