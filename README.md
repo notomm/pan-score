@@ -18,7 +18,7 @@ Write on the page, open Guitar Pro files, print PDFs, and turn recordings into n
 
 <br>
 
-<img src="docs/img/tab.jpg" alt="A guitar part as notation and tab">
+<img src="docs/img/preview.webp" alt="Score: typing a guitar tab, and turning a recording into notes">
 
 </div>
 
